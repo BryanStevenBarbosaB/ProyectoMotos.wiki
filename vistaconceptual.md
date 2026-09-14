@@ -1,6 +1,7 @@
 # Modelo de clases
 
 
-<img width="956" height="443" alt="Parqueadero" src="https://github.com/user-attachments/assets/2b08ddb5-35de-416c-9e07-ab3e677606e7" />
+<img width="863" height="699" alt="Car and Driver Class Diagram" src="https://github.com/user-attachments/assets/1b96dbdc-3dd4-4efb-9d26-672fbd85af94" />
+
 
 
